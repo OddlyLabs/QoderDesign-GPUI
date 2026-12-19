@@ -1,0 +1,8 @@
+[package]
+name = "qoder-consumer-smoke"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+qoder-design-gpui = { path = "../.." }
+[profile.dev]
+debug = 0
